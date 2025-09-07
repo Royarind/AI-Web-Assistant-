@@ -1,0 +1,7 @@
+streamlit
+groq
+dotenv
+pandas
+requests
+sqlite3
+browser-use
